@@ -1,0 +1,20 @@
+import numpy as np
+
+
+temperaturas = np.round(np.random.uniform(15, 35, 7), 1)
+
+print(" Temperaturas registradas en la semana (°C):")
+print(temperaturas)
+
+
+promedio = np.mean(temperaturas)     
+dia_mas_caluroso = np.argmax(temperaturas) + 1
+dia_mas_frio = np.argmin(temperaturas) + 1
+maximo = np.max(temperaturas)
+minimo = np.min(temperaturas)
+
+
+print("\n Resumen de la semana:")
+print(f"Temperatura promedio: {promedio:.1f}°C")
+print(f"Día más caluroso: Día {dia_mas_caluroso} con {maximo}°C")
+print(f"Día más frío: Día {dia_mas_frio} con {minimo}°C")
